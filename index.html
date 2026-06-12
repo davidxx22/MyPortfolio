@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David Rey P. Bali-os — Web Developer & BSIT Student</title>
+  <meta name="description"
+    content="Portfolio of David Rey P. Bali-os — a BSIT student and web developer specializing in UI/UX design and frontend development." />
+  <meta name="author" content="David Rey P. Bali-os" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="David Rey P. Bali-os — Web Developer" />
+  <meta property="og:description"
+    content="BSIT student & web developer crafting clean, user-focused digital experiences." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <!-- Lucide Icons (CDN) -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="navbar" id="navbar">
+    <nav class="navbar__inner container">
+      <a href="#home" class="navbar__logo">
+        <span class="logo-bracket"></span>Bali-os<span class="logo-dot"></span>
+      </a>
+
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO / HOME ============ -->
+    <section class="hero" id="home">
+      <div class="hero__bg-grid"></div>
+      <div class="hero__glow hero__glow--1"></div>
+      <div class="hero__glow hero__glow--2"></div>
+
+      <div class="hero__content container">
+        <p class="hero__greeting reveal">Hi there, I'm</p>
+        <h1 class="hero__name reveal">David Rey P. <span class="gradient-text">Bali-os</span></h1>
+        <p class="hero__role reveal">
+          <span class="role-tag">BSIT Student</span>
+        </p>
+        <p class="hero__tagline reveal" id="heroTagline">
+          I design and build clean, user-focused digital experiences
+          — from wireframes in Figma to responsive code in the browser.
+        </p>
+        <div class="hero__cta reveal">
+          <a href="#projects" class="btn btn--primary">
+            <i data-lucide="folder-open" class="btn-icon"></i>
+            View My Work
+          </a>
+          <a href="#contact" class="btn btn--outline">
+            <i data-lucide="send" class="btn-icon"></i>
+            Contact Me
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal">
+          <span class="section__number"></span> About Me
+        </h2>
+
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>
+              I'm a <strong>Bachelor of Science in Information Technology</strong> student
+              at Davao del Norte State College
+              with a passion for web development and UI/UX design. I bridge
+              the gap between design and development — turning ideas into
+              clean, functional, and visually compelling websites.
+            </p>
+            <p>
+              Currently sharpening my skills in frontend technologies and
+              design thinking, I'm driven by curiosity and a commitment to
+              building things that matter. When I'm not coding, you'll find
+              me exploring new design trends or experimenting with creative
+              side projects.
+            </p>
+            <div class="about__highlights">
+              <div class="highlight-item">
+                <i data-lucide="graduation-cap" class="highlight-icon"></i>
+                <div>
+                  <strong>BSIT Student</strong>
+                  <span>Information Technology</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i data-lucide="palette" class="highlight-icon"></i>
+                <div>
+                  <strong>UI/UX Enthusiast</strong>
+                  <span>Design-Driven Development</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i data-lucide="code-2" class="highlight-icon"></i>
+                <div>
+                  <strong>Web Developer</strong>
+                  <span>Frontend Focused</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__visual reveal">
+            <div class="about__image-container">
+              <img src="images/mypicture.jpg" alt="David Rey P. Bali-os" class="about__img" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <h2 class="section__title reveal">
+          <span class="section__number"></span> Skills & Tools
+        </h2>
+        <p class="section__subtitle reveal">Technologies and tools I use to bring ideas to life.</p>
+
+        <div class="skills__grid">
+
+          <div class="skill-card reveal" data-skill="figma">
+            <div class="skill-card__icon-wrap">
+              <svg class="skill-card__icon" viewBox="0 0 38 57" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M19 28.5C19 23.2533 23.2533 19 28.5 19C33.7467 19 38 23.2533 38 28.5C38 33.7467 33.7467 38 28.5 38C23.2533 38 19 33.7467 19 28.5Z"
+                  fill="#1ABCFE" />
+                <path
+                  d="M0 47.5C0 42.2533 4.25329 38 9.5 38H19V47.5C19 52.7467 14.7467 57 9.5 57C4.25329 57 0 52.7467 0 47.5Z"
+                  fill="#0ACF83" />
+                <path d="M19 0V19H28.5C33.7467 19 38 14.7467 38 9.5C38 4.25329 33.7467 0 28.5 0H19Z" fill="#FF7262" />
+                <path d="M0 9.5C0 14.7467 4.25329 19 9.5 19H19V0H9.5C4.25329 0 0 4.25329 0 9.5Z" fill="#F24E1E" />
+                <path d="M0 28.5C0 33.7467 4.25329 38 9.5 38H19V19H9.5C4.25329 19 0 23.2533 0 28.5Z" fill="#A259FF" />
+              </svg>
+            </div>
+            <h3 class="skill-card__name">Figma</h3>
+            <p class="skill-card__desc">Prototyping & Design</p>
+          </div>
+
+          <div class="skill-card reveal" data-skill="html">
+            <div class="skill-card__icon-wrap">
+              <i data-lucide="file-code-2" class="skill-card__lucide-icon" style="color:#e44d26;"></i>
+            </div>
+            <h3 class="skill-card__name">HTML5</h3>
+            <p class="skill-card__desc">Semantic Markup</p>
+          </div>
+
+          <div class="skill-card reveal" data-skill="css">
+            <div class="skill-card__icon-wrap">
+              <i data-lucide="paintbrush" class="skill-card__lucide-icon" style="color:#2965f1;"></i>
+            </div>
+            <h3 class="skill-card__name">CSS3</h3>
+            <p class="skill-card__desc">Styling & Animations</p>
+          </div>
+
+          <div class="skill-card reveal" data-skill="js">
+            <div class="skill-card__icon-wrap">
+              <i data-lucide="braces" class="skill-card__lucide-icon" style="color:#f7df1e;"></i>
+            </div>
+            <h3 class="skill-card__name">JavaScript</h3>
+            <p class="skill-card__desc">Interactivity & Logic</p>
+          </div>
+
+          <div class="skill-card reveal" data-skill="responsive">
+            <div class="skill-card__icon-wrap">
+              <i data-lucide="smartphone" class="skill-card__lucide-icon" style="color:#4f7df5;"></i>
+            </div>
+            <h3 class="skill-card__name">Responsive Design</h3>
+            <p class="skill-card__desc">Mobile-First Layouts</p>
+          </div>
+
+          <div class="skill-card reveal" data-skill="uiux">
+            <div class="skill-card__icon-wrap">
+              <i data-lucide="pen-tool" class="skill-card__lucide-icon" style="color:#8b5cf6;"></i>
+            </div>
+            <h3 class="skill-card__name">UI/UX Design</h3>
+            <p class="skill-card__desc">User-Centered Thinking</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <h2 class="section__title reveal">
+          <span class="section__number"></span> Featured Projects
+        </h2>
+        <p class="section__subtitle reveal">A selection of my recent work — click any card to explore the full project.
+        </p>
+
+        <div class="projects__grid">
+
+          <!-- Project 1: PhilHealth -->
+          <a href="https://www.figma.com/proto/IqVhK0L4uuP7W7TmbYNGC9/PMRF-Assignment-2?node-id=66-139&page-id=0%3A1&starting-point-node-id=66%3A139&t=JQaBstYDqnHdKY4O-1"
+            class="project-card reveal" target="_blank" rel="noopener noreferrer" id="project-philhealth">
+            <div class="project-card__preview project-card__preview--1">
+              <img src="images/Philhealth.png" alt="PhilHealth Website Preview" class="project-card__img" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__header">
+                <h3 class="project-card__title">PhilHealth Website</h3>
+                <i data-lucide="external-link" class="project-card__link-icon"></i>
+              </div>
+              <p class="project-card__desc">
+                A modern, user-centered redesign of the PhilHealth web experience — featuring intuitive navigation,
+                accessible layouts, and a clean visual identity.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag">Figma</span>
+                <span class="tag">UI/UX</span>
+                <span class="tag">Prototype</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Project 2: Sakyan -->
+          <a href="https://www.figma.com/proto/9say59U9fgmfAGuh76nkPq/HCI-Figma-Prototype?node-id=64-207&viewport=180%2C376%2C0.06&t=Xdh6pAjjrwbHjwGe-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=218%3A97&page-id=0%3A1"
+            class="project-card reveal" target="_blank" rel="noopener noreferrer" id="project-sakyan">
+            <div class="project-card__preview project-card__preview--2">
+              <img src="images/Sakyan.png" alt="Sakyan App Preview" class="project-card__img" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__header">
+                <h3 class="project-card__title">Sakyan</h3>
+                <i data-lucide="external-link" class="project-card__link-icon"></i>
+              </div>
+              <p class="project-card__desc">
+                A centralized car rental marketplace that streamlines car comparison, availability tracking, and booking
+                for a faster and more reliable rental experience in Mindanao.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag">Figma</span>
+                <span class="tag">HCI</span>
+                <span class="tag">Prototype</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Project 3: SkillBridge -->
+          <a href="https://skill-bridge-six-psi.vercel.app/" class="project-card reveal" target="_blank"
+            rel="noopener noreferrer" id="project-skillbridge">
+            <div class="project-card__preview project-card__preview--3">
+              <img src="images/Screenshot 2026-06-12 122059.png" alt="SkillBridge Preview" class="project-card__img" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__header">
+                <h3 class="project-card__title">SkillBridge</h3>
+                <i data-lucide="external-link" class="project-card__link-icon"></i>
+              </div>
+              <p class="project-card__desc">
+                A web-based OJT placement decision support system that uses NLP-assisted skills assessment to analyze
+                student competencies and recommend suitable company positions for internship placement.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag">Decision Support System</span>
+                <span class="tag">NLP</span>
+                <span class="tag">OJT Placement</span>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <h2 class="section__title reveal">
+          <span class="section__number"></span> Get In Touch
+        </h2>
+        <p class="section__subtitle reveal">
+          Have a project in mind or just want to say hello?<br />
+          I'd love to hear from you.
+        </p>
+
+        <div class="contact__grid">
+          <form class="contact__form reveal" id="contactForm" action="mailto:davidreybali-os@email.com" method="POST"
+            enctype="text/plain">
+            <div class="form-group">
+              <label for="contactName" class="form-label">Name</label>
+              <input type="text" id="contactName" name="name" class="form-input" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="contactEmail" class="form-label">Email</label>
+              <input type="email" id="contactEmail" name="email" class="form-input" placeholder="your@email.com"
+                required />
+            </div>
+            <div class="form-group">
+              <label for="contactMessage" class="form-label">Message</label>
+              <textarea id="contactMessage" name="message" class="form-input form-textarea"
+                placeholder="Tell me about your project..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="contactSubmit">
+              <i data-lucide="send" class="btn-icon"></i>
+              Send Message
+            </button>
+          </form>
+
+          <div class="contact__info reveal">
+            <div class="contact__info-card">
+              <i data-lucide="mail" class="contact-info-icon"></i>
+              <div>
+                <strong>Email</strong>
+                <span>davidreybali-os@email.com</span>
+              </div>
+            </div>
+            <div class="contact__info-card">
+              <i data-lucide="map-pin" class="contact-info-icon"></i>
+              <div>
+                <strong>Location</strong>
+                <span>Philippines</span>
+              </div>
+            </div>
+            <div class="contact__info-card">
+              <i data-lucide="briefcase" class="contact-info-icon"></i>
+              <div>
+                <strong>Availability</strong>
+                <span>Open to opportunities</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; 2026 David Rey P. Bali-os. All rights reserved.</p>
+      <p class="footer__credit">Designed & Built with <span class="gradient-text">&hearts;</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
